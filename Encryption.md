@@ -87,6 +87,8 @@ These options apply to S3 connections. Whether a provider supports SSE-KMS or SS
 
 ### SSE-C: encryption with your own key
 
+![The connection editor with SSE-C selected and the key row](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/sse-c.png)
+
 With SSE-C the provider encrypts each object with a 256-bit key that Ferry sends with every request. The provider does not keep the key, so without it nobody can read these files, not even the provider.
 
 **Set it up**

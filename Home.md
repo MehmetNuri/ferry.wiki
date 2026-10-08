@@ -20,6 +20,8 @@
 | Choose a provider to add a connection | Browse a server like a folder |
 | ![Quick preview of a photo](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/preview.png) | ![An unlocked Cryptomator vault](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/vault.png) |
 | Quick preview with the space key | Cryptomator vaults open in place |
+| ![The transfer queue](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/transfers.png) | ![The storage analyzer](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/analyzer.png) |
+| Transfers with speed and time left | See what takes up the space |
 
 ## Guides
 

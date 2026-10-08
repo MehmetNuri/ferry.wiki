@@ -14,6 +14,8 @@ ferry rm -r Work:photos/old                    # remove a folder
 
 Run `ferry` without a command to open the window.
 
+![ferry connections and ferry ls -l in a terminal](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/command-line.png)
+
 ## Overview
 
 | Command | What it does |
@@ -45,7 +47,14 @@ Names with spaces need quotes:
 ferry ls "My Work:photos/2026"
 ```
 
-On file servers (SFTP, FTP, WebDAV, Nextcloud, ownCloud) and on Google Drive, the part after the colon is the top-level entry that `ferry ls CONNECTION` prints, followed by the path. Run `ferry ls CONNECTION` first to see what to write there.
+File servers (SFTP, FTP, WebDAV, Nextcloud, ownCloud) have no buckets, so the part after the colon is simply the path:
+
+```sh
+ferry ls "Home Server:Documents"
+ferry get -r "Home Server:Photos" ~/Pictures
+```
+
+On Google Drive the first part is the drive (`My Drive` or a shared drive), and on Azure Blob Storage it is the container. A name that does not exist is reported together with the ones that do. `ferry ls CONNECTION` lists them.
 
 If the name is not a saved connection, `ferry` stops with:
 

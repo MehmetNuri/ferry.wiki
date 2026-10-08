@@ -94,6 +94,8 @@ For a single file the dialog shows the size and date of both versions.
 
 ## Sync a folder
 
+![Sync a Local Folder, with the sync mode chosen before the folder](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/sync.png)
+
 Sync compares a local folder with a bucket location and transfers only what changed.
 
 1. Open the bucket folder to sync with.
@@ -115,6 +117,8 @@ A file counts as unchanged when the size is equal and the destination is not old
 Files named in **Preferences** › **Leave Out When Uploading Folders** (by default `.DS_Store`, `Thumbs.db` and `desktop.ini`) are skipped when uploading or syncing folders, and an upload mirror does not delete them from the bucket.
 
 ## Backup jobs
+
+![The Backups page with a new backup job](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/backups.png)
 
 A backup job uploads a local folder to a bucket on a schedule, or whenever files change. Open **Backups** in the sidebar.
 

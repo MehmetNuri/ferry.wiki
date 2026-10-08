@@ -38,6 +38,8 @@ No. Ferry has no analytics, crash reporting or update checks. It connects only t
 
 ## Which providers are tested?
 
+![The Compatibility page](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/compatibility.png)
+
 Ferry comes with ready-made settings for Amazon S3, Cloudflare R2, Supabase Storage, MinIO, Backblaze B2, Wasabi, DigitalOcean Spaces, Hetzner, Scaleway, OVHcloud, Akamai (Linode), Exoscale, Storj and Google Cloud Storage. Other S3-compatible servers, such as Ceph, Garage or SeaweedFS, are added with their endpoint address.
 
 S3-compatible services differ in what they support. To see what yours offers, open the **Compatibility** page, choose **Run Test**, and read the result. It calls every S3 operation Ferry uses. With **Include write tests** on, it creates temporary objects in the open bucket and removes them afterwards. **Copy Report** copies the result, which is useful in a bug report.

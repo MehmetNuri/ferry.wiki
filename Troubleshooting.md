@@ -28,6 +28,8 @@ Before anything else, open the connection editor and use **Test Connection**. It
 
 ### "This provider does not support this feature"
 
+![The Compatibility page shows which operations a provider supports](https://raw.githubusercontent.com/wiki/MehmetNuri/ferry/images/compatibility.png)
+
 S3-compatible services implement different parts of the S3 API. When a service answers that an operation is not implemented, Ferry shows this message instead of a raw error. Some providers, such as Supabase Storage, answer with a success code and an unreadable reply for features they lack; Ferry reports these the same way.
 
 To see which features your provider supports, connect, open a bucket and go to **Compatibility** in the sidebar. **Run Test** calls every S3 operation Ferry uses and marks each as **Supported**, **Unsupported**, **Access denied** or **Error**. **Include write tests** also uploads, copies and deletes temporary objects. **Copy Report** copies the result, which is useful in a bug report.
