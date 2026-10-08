@@ -10,6 +10,8 @@ Ferry offers three kinds of encryption:
 
 ## Cryptomator vaults
 
+![An unlocked Cryptomator vault showing cleartext names](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/vault.png)
+
 A Cryptomator vault is a folder whose file names and contents are encrypted on your computer before they are uploaded. The storage provider only sees encrypted data. Ferry reads and writes vaults in format 8, the format of current Cryptomator apps, so the same vault opens in Ferry and in the Cryptomator apps.
 
 Vaults work in any bucket and on any file server Ferry connects to.
@@ -111,6 +113,8 @@ The key is stored in the GNOME keyring together with the connection's other secr
 **If you lose the key, the files encrypted with it cannot be read.** Neither Ferry nor the provider can recover them.
 
 ## Encrypted connection backups
+
+![Export Connections with a password, an age or SSH key, or a GnuPG key](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/export.png)
 
 You can export all connections to a file and import them on another computer. Connection details are always included. The access keys (and an SSE-C key, if set) are only included when the file is protected.
 

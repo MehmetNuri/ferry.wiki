@@ -55,6 +55,12 @@ Ubuntu 24.04 is not supported: its libadwaita is older than the version Ferry ne
 sudo pacman -U Ferry-*-linux-x86_64.pkg.tar.zst
 ```
 
+## First start
+
+After installing, open Ferry from the applications overview. The start page shows a tile for each provider. Choose one to add your first connection, as described in [[Connecting to services]].
+
+![The start page of Ferry](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/welcome.png)
+
 ## Optional extras
 
 These are not needed to run Ferry. Install them for the features listed.

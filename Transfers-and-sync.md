@@ -4,6 +4,8 @@ Every upload, download, copy, move and sync goes through one transfer queue. Thi
 
 ## The transfer queue
 
+![The transfer queue with a running download and two finished uploads](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/transfers.png)
+
 Click the **Transfers** button in the header bar to open the queue. Each row shows the file, its state, the progress, the speed and the time left.
 
 ### Order and priority

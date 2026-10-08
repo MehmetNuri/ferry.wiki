@@ -12,6 +12,15 @@
 | Cloud drives | Google Drive (through GNOME Online Accounts) |
 | Object storage | Amazon S3, Cloudflare R2, MinIO, Backblaze B2, Wasabi, DigitalOcean Spaces, Hetzner, Scaleway, OVHcloud, Akamai (Linode), Exoscale, Storj, Supabase Storage, Google Cloud Storage, Azure Blob Storage, and any other S3-compatible server such as Ceph, Garage or SeaweedFS |
 
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Choose a provider](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/welcome.png) | ![Documents on a file server](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/documents.png) |
+| Choose a provider to add a connection | Browse a server like a folder |
+| ![Quick preview of a photo](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/preview.png) | ![An unlocked Cryptomator vault](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/vault.png) |
+| Quick preview with the space key | Cryptomator vaults open in place |
+
 ## Guides
 
 - [[Installation]]: Flatpak, Fedora, Debian, Ubuntu, Pardus and Arch Linux

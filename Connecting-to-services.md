@@ -4,6 +4,8 @@ This page explains how to add a connection in Ferry and what to enter for each p
 
 ## Adding a connection
 
+![The start page with a tile for each provider](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/welcome.png)
+
 There are three ways to open the connection editor:
 
 - Click the **+** button (**New Connection**) at the top of the sidebar, or press **Ctrl+N**.
@@ -208,9 +210,13 @@ This works for all S3 providers, not only Amazon S3.
 
 ## File servers
 
+![A file server open in Ferry](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/server.png)
+
 For file servers the **Credentials** fields are named **User name** and **Password** (SFTP: **Password or key passphrase**). **Folder (optional)** sets the folder the connection opens in; without one it opens in your home folder (for WebDAV, at the address you entered).
 
 ### SFTP (SSH)
+
+![The connection editor for SFTP with a jump host](https://raw.githubusercontent.com/MehmetNuri/ferry/main/data/screenshots/connection.png)
 
 | Field | What to enter |
 | --- | --- |
